@@ -1,0 +1,302 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+    box-sizing: border-box;
+}
+/*auxiliary classes*/
+.hidden{
+    display: none;
+}
+/*navigation styles*/
+nav{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 100%;
+    position: fixed;
+}
+nav section{
+    display: flex;
+    background-color: rgb(255, 255, 255) ;
+    padding: 1em;
+    border-radius: 1em;
+    border: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.2);
+}
+nav ul{
+    list-style-type: none;
+    padding: 5px;
+    margin: 0;
+}
+nav ul li{
+    display:inline-block;
+    padding: 0 10px;
+    vertical-align: middle;
+}
+
+.nav-links-image{
+    width: 20px;
+}
+.logo{
+    margin-top: 5px;
+    border-right: 1px solid black;
+}
+.download-cv{
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 1em;
+}
+.dl-img{
+    width: 20px;
+}
+/*sections styles*/
+
+/*Home-section*/
+.home-container{
+    background-color: #f8f8f8;
+
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.current-state{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.dot-marker{
+    display: flex;
+    background-color: white;
+    padding: 10px;
+    border-radius: 1.5em;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+.green-dot{
+    background-color:#10B981;
+    height: 10px;
+    width: 10px;
+    border-radius: 5px;
+    margin-right: 5px;
+    margin-top: 3px;
+    vertical-align: middle;
+}
+.availability{
+    margin: 0;
+    display: inline-block;
+    border-color: rgba(0,0,0,0.1);
+    font-family: "JetBrains Mono";
+    font-size: 13px;
+}
+.full-Name{
+    font-Family: "Outfit";
+    font-size: 5rem;
+    margin: 20px 0;
+}
+.Role{
+    font-family: "JetBrains Mono";
+    color: #c7c4c4;
+}
+.descriptions{
+    font-family: "Outfit";
+    font-size: 20px;
+    max-width:600px;
+    color: #6b6969;
+}
+.view-btn{
+    background-color: black;
+    color: white;
+    font-family: "Outfit";
+    font-weight: bold;
+    padding: 1em 2em;
+    border-radius: 1em;
+    border: 1px solid black;
+}
+.get-btn{
+    background-color: white;
+    font-family: "Outfit";
+    font-weight: bold;
+    color: black;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 1em 2em;
+    border-radius: 1em;
+}
+.skills{
+ margin-top: 4em;
+}
+.skill{
+    background-color: white;
+    padding: 10px;
+    border: 1px solid rgba(0,0,0,0.1);
+    border-radius: 2em;
+    font-family: "JetBrains Mono";
+    font-size: 11px;
+    margin: 0 7px;
+}
+
+/*About-section*/
+.About-section{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    padding: 0 4em 0 4em;
+    margin-top: 3em;
+}
+.About-section header p{
+  font-family: 'JetBrains Mono';
+  color: #c7c4c4;
+  max-width: 600px;
+}
+.About-section header h2{
+    font-family: 'Outfit';
+    color: black;
+    font-size: 32px;
+}
+.articles-accomplishments{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    column-gap: 1em;
+}
+.articles-accomplishments article{
+    font-family: "Outfit";
+    color: rgba(135, 135, 135, 0.6);
+}
+.accomplishments{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1em;
+    row-gap: 1em;
+}
+.accomplishment{
+    background-color: #f8f8f8;
+    padding-left: 2em;
+    border-radius: 1em;
+    border: 1px solid rgba(0,0,0,0.14);
+}
+.accomplishment h2{
+    font-family: 'Outfit';
+    font-size: 32px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+.accomplishment p{
+    color: rgba(135, 135, 135, 0.6);
+    margin-bottom: 0;
+    margin-top: 10px;
+    font-family: "Outfit";
+}
+.main-services {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1em;
+    row-gap: 1em;
+    margin-top: 4em;
+}
+.service{
+    background-color: #f8f8f8;
+    border: 1px solid rgba(0,0,0,0.14);
+    border-radius: 1em;
+    padding: 2em 0 2em 2em;
+}
+.service button{
+    background-color: rgba(173, 169, 169, 0.973);
+    border: 1px solid transparent;
+    padding: 5px;
+    vertical-align: top;
+    border-radius: 1em;
+}
+.service-img{
+    width: 30px;
+}
+.service article{
+    display: inline-block;
+}
+.service article h4{
+margin-bottom: 5px;
+margin-top: 0;
+font-family: 'Outfit';
+
+}
+.service article p{
+    margin: 0;
+    font-family: 'Outfit';
+    font-size: 14px;
+    max-width: 300px;
+}
+
+/*Experience*/
+.Experience-section{
+    background-color: #f8f8f8;
+    padding: 2em 4em;
+    margin-top: 4em;
+}
+.Experience-section .headings p{
+    font-family: 'JetBrains Mono';
+    font-size: 16px;
+    color: #C7C4C4;
+}
+.Experience-section .headings h2{
+    font-family: 'Outfit';
+    font-size: 32px;
+}
+.experience{
+    background-color: white;
+    margin-bottom: 1em;
+    padding: 1em;
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+    border: 1px solid rgba(0,0,0,0.14);
+}
+.experience header{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+.experience header h1{
+    font-family: 'Outfit';
+    font-size: 24px;
+    margin: 0;
+}
+
+.experience header p{
+    font-family: 'Outfit';
+    font-size: 14px;
+    margin: 0;
+    color: #c7c4c4;
+}
+
+.technology{
+    background-color: rgba(173, 169, 169, 0.973);
+    padding: 10px;
+    border: 1px solid rgba(0,0,0,0.1);
+    border-radius: 2em;
+    font-family: "JetBrains Mono";
+    font-size: 11px;
+    margin: 0 7px;
+}
+.unhide-button, .hide-button{
+    margin-top: 2em;
+    background-color: rgba(173, 169, 169, 0.973);
+    border: 1px solid transparent;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+/* .experience-details {
+    background-color: white;
+    display: none;
+    transform: translateY(-100%); 
+    transition: transform 0.5s ease-in-out;
+  }
+  
+ 
+  .experience-details.active {
+    display: block;
+    transform: translateY(0); 
+  } */
+
