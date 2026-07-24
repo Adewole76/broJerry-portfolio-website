@@ -144,6 +144,25 @@ nav ul li:hover{
     font-size: 11px;
     margin: 0 7px;
 }
+/*homesection responsiveness*/
+@media (max-width: 832px) {
+    .full-Name{
+        margin-top: 0
+    }
+    .current-state{
+      margin-top: 5em;
+    }
+}
+
+
+
+
+
+
+
+
+
+
 
 /*About-section*/
 .About-section{
@@ -234,6 +253,32 @@ font-family: 'Outfit';
     font-size: 14px;
     max-width: 300px;
 }
+/*about section responsiveness*/
+@media (max-width: 832px) {
+    .About-section{
+        padding: 2em 1em;
+    }
+    .articles-accomplishments{
+    display: grid;
+    grid-template-columns: 100%;
+    row-gap: 1em;
+}
+.accomplishment{
+    padding-left: 1em;
+    padding-bottom: 1em;
+}
+.service{
+    padding-left: 1em;
+}
+.main-services {
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: 1em;
+    row-gap: 1em;
+    margin-top: 4em;
+}
+}
+
 
 /*Experience*/
 .Experience-section{
@@ -294,6 +339,11 @@ font-family: 'Outfit';
     border: 1px solid transparent;
     padding: 5px 10px;
     border-radius: 15px;
+}
+@media (max-width: 832px) {
+    .Experience-section{
+        padding: 2em 1em
+    }
 }
 
 /* .experience-details {
@@ -387,11 +437,16 @@ font-family: 'Outfit';
     margin: 0 7px;
     display: inline-block
 }
+@media (max-width: 832px) {
+    .project-section{
+        padding: 2em 1em;
+    }
+}
 
 
 /*Contact-section*/
 .Contact-section{
-    padding: 2em 4em;
+    padding: 2em 4em 6em 2em;
     margin-top: 3em;
     background-color: #f8f8f8;
     z-index: 100;
@@ -468,4 +523,14 @@ font-family: 'Outfit';
 }
 .send-btn-img{
     width: 20px;
+}
+/*contact section*/
+@media (max-width: 832px) {
+    .Contact-section{
+        padding: 2em 1em 4em 1em;
+    }
+   .platforms-forms{
+    display: grid;
+    grid-template-columns: 100%;
+}
 }

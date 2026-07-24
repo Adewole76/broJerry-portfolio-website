@@ -1,3 +1,4 @@
+window.addEventListener('resize', () => AOS.refreshHard());
 const experienceContainer = document.querySelector('.experiences-container');
 const mainProjectContainer = document.querySelector('.main-project-container');
 console.log(mainProjectContainer);
