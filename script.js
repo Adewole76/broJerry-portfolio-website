@@ -141,7 +141,7 @@ const mappedProjects = projects.map((project, index) => {
 
         <ul class="tech-list">
             ${project.Technologis.map((tech, i) => {
-                return `<li data-aos="zoom-in" data-aos-duration="500" data-aos-delay="${900 + i * 80}">${tech}<li>`
+                return `<li data-aos="zoom-in" data-aos-duration="500" data-aos-delay="${900 + i * 80}">${tech}</li>`
             }).join('')}
         </ul>
     </div>`;
