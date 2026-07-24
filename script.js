@@ -1,4 +1,6 @@
 const experienceContainer = document.querySelector('.experiences-container');
+const mainProjectContainer = document.querySelector('.main-project-container');
+console.log(mainProjectContainer);
 console.log(experienceContainer);
 const arrayofRoles = [
     {
@@ -56,7 +58,7 @@ const arrayofRoles = [
     }
 ]
 const mappedArrayofRoles = arrayofRoles.map((role, index) => {
-    return `<div class="experience">
+    return `<div class="experience" data-aos="fade-up" data-aos-duration="700" data-aos-delay="250">
     <header>
         <section>
           <img>
@@ -76,13 +78,13 @@ const mappedArrayofRoles = arrayofRoles.map((role, index) => {
 
         <ul>
             ${role.Achievements.map(achievement =>{
-                return `<li>${achievement}</li>`
+                return `<li data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">${achievement}</li>`
             }).join("")}
         </ul>
         
         <footer>
             ${role.Technologies.map(tech => {
-            return`<button class="technology">${tech}</button>`
+            return`<button class="technology" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="150">${tech}</button>`
             }).join("")}
         </footer>
     </section>
@@ -111,3 +113,38 @@ for(let i = 0; i < hideButton.length; i++){
     })
 }
   
+const projects = [
+    {
+        projectImg: 'icons/shankTiks.png',
+        Name: 'ShankTiks',
+        Year: '2026',
+        description: 'ShanksTix (An event and ticketing system),powering the the ticketing ecosystem',
+        Technologis: ['Javascript', 'Expressjs', 'TypeScript', 'Api Documentation', 'Prisma ORM', 'PostgreSQL'],
+        GithubLink: '',
+        DemoLink: 'https://shankstix.com/'  
+    }
+]
+
+const mappedProjects = projects.map((project, index) => {
+    return `<div class="project" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+        <img class="project-image" data-aos="zoom-in" data-aos-duration="900" data-aos-delay="300" src="${project.projectImg}">
+        
+        <section class="year-demo-link">
+            <p class="project-year" data-aos="fade-right" data-aos-duration="600" data-aos-delay="500">${project.Year}</p>
+            <a href="${project.DemoLink}" data-aos="fade-left" data-aos-duration="600" data-aos-delay="500"><img class="link-img" src="icons/link.png">Live</a>
+        </section>
+
+        <section class="name-description">
+            <h2 data-aos="fade-up" data-aos-duration="700" data-aos-delay="650">${project.Name}</h2>
+            <p data-aos="fade-up" data-aos-duration="700" data-aos-delay="780">${project.description}</p>
+        </section>
+
+        <ul class="tech-list">
+            ${project.Technologis.map((tech, i) => {
+                return `<li data-aos="zoom-in" data-aos-duration="500" data-aos-delay="${900 + i * 80}">${tech}<li>`
+            }).join('')}
+        </ul>
+    </div>`;
+  }).join('');
+
+mainProjectContainer.innerHTML = mappedProjects

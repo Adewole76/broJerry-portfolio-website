@@ -16,61 +16,62 @@
 <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />   
 <title>Document</title>
 </head>
-<body>  <nav>
-    <section>
-        <header class="logo">JR</header>
+<body>  
+  <nav>
+    <section data-aos="fade-down" data-aos-duration="700" data-aos-delay="0">
+        <header class="logo" data-aos="fade-right" data-aos-duration="500" data-aos-delay="100">JB</header>
         <ul>
-            <a><li class="home"><img class="nav-links-image" src="icons/home (1).png" alt=""></li></a>
-            <a><li class="about"><img class="nav-links-image" src="icons/user.png" alt=""></li></a>
-            <a><li class="message"><img class="nav-links-image" src="icons/comment.png" alt=""></li></a>
-            <a><li class="projects"><img class="nav-links-image" src="icons/folder.png" alt=""></li></a>
+            <a href="#home"><li class="home" data-aos="fade-down" data-aos-duration="500" data-aos-delay="200"><img class="nav-links-image" src="icons/home (1).png" alt=""></li></a>
+            <a href="#About"><li class="about" data-aos="fade-down" data-aos-duration="500" data-aos-delay="280"><img class="nav-links-image" src="icons/user.png" alt=""></li></a>
+            <a href="#Exper"><li class="message" data-aos="fade-down" data-aos-duration="500" data-aos-delay="360"><img class="nav-links-image" src="icons/comment.png" alt=""></li></a>
+            <a href="#contact"><li class="projects" data-aos="fade-down" data-aos-duration="500" data-aos-delay="440"><img class="nav-links-image" src="icons/folder.png" alt=""></li></a>
         </ul>
-        <button class="download-cv"><img class="dl-img" src="icons/download (1).png">CV</button>
+        <a class="download-cv" href="assets/BOWOTO_JEREMIAH_TEMITOPE..pdf" download="Developer_Resume.pdf" data-aos="fade-left" data-aos-duration="500" data-aos-delay="200"><img class="dl-img" src="icons/download (1).png">CV</a>
     </section>
     </nav>
-    <main class="home-container">
+    <main class="home-container" id="home">
         <div>
             <section class="info">
             <footer class="current-state"><p class="availability">
-              <section class="dot-marker">
+              <section data-aos="zoom-in" data-aos-delay="650" data-aos-duration="600" class="dot-marker">
                 <div class="green-dot"></div>
                 <p class="availability">Available for hire</p>
               </section>
             </footer>
-            <h1 class="full-Name" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">Jerry Bowoto</h1>
-            <h3 data-aos="fade-up" data-aos-duration="1000" data-aos-delay="700" class="Role">Senior Backend Engineer</h3>
-            <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="900" class="descriptions">I architect distributed systems and APIS that scale to millions-
+            <h1 class="full-Name" data-aos="fade-up" data-aos-duration="900" data-aos-delay="800">Jerry Bowoto</h1>
+            <h3 data-aos="fade-up" data-aos-duration="900" data-aos-delay="950" class="Role">Senior Backend Engineer</h3>
+            <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="1100" class="descriptions">I architect distributed systems and APIS that scale to millions-
                 clean contrancts, observable infrastructure, zero surprises in production</p>
             </section>
             <section class="view-contact-btns">
-                <button class="view-btn">View Projects   &rarr;</button>
-                <button class="get-btn">Get in touch</button>
+                <button data-aos="zoom-in" data-aos-duration="700" data-aos-delay="1300" class="view-btn">View Projects &rarr;</button>
+                <button data-aos="zoom-in" data-aos-duration="700" data-aos-delay="1420" class="get-btn">Get in touch</button>
             </section>
             <section class="skills">
-                <button class="skill"> JavaScript </button>
-                <button class="skill">Typescript</button>
-                <button class="skill">expressJs</button>
-                <button class="skill"> NodeJs</button>
-                <button class="skill">Prisma</button>
-                <button class="skill">mongoDb</button>
+                <button data-aos="zoom-in" data-aos-delay="1600" data-aos-duration="500" class="skill"> JavaScript </button>
+                <button data-aos="zoom-in" data-aos-delay="1680" data-aos-duration="500" class="skill">Typescript</button>
+                <button data-aos="zoom-in" data-aos-delay="1760" data-aos-duration="500" class="skill">expressJs</button>
+                <button data-aos="zoom-in" data-aos-delay="1840" data-aos-duration="500" class="skill"> NodeJs</button>
+                <button data-aos="zoom-in" data-aos-delay="1920" data-aos-duration="500" class="skill">Prisma</button>
+                <button data-aos="zoom-in" data-aos-delay="2000" data-aos-duration="500" class="skill">mongoDb</button>
     
             </section>
         </div>
     </main>
 
-    <main class="About-section">
+    <main class="About-section" id="About">
   <header>
-    <p>01-About</p>
-    <h2>Built on the server side</h2>
+    <p data-aos="fade-right" data-aos-duration="600" data-aos-delay="0">01-About</p>
+    <h2 data-aos="fade-up" data-aos-duration="800" data-aos-delay="150">Built on the server side</h2>
   </header>
   <section class="articles-accomplishments">
     <article>
-      <p>
+      <p data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
         I'm a backend engineer based in Nigeria with 3 years
          of experience building the infrastructure that keeps product running under load.My work sits at the
         intersction of system design, developer tooling and production reliability.
       </p>
-      <p>
+      <p data-aos="fade-up" data-aos-duration="800" data-aos-delay="450">
         I'm a backend engineer currently
          working at Shanks Media, where 
          I focus on building robust, 
@@ -82,26 +83,26 @@
       </p>
     </article>
     <section class="accomplishments">
-      <div class="accomplishment">
+      <div class="accomplishment" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
         <h2 >8+</h2>
         <p>Years experience</p>
       </div>
-      <div class="accomplishment">
+      <div class="accomplishment" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="520">
         <h2>10+</h2>
         <p>Systems shipped</p>
       </div>
-      <div class="accomplishment">
+      <div class="accomplishment" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="640">
         <h2>99.97%</h2>
         <p>Uptime SLA</p>
       </div>
-      <div class="accomplishment">
+      <div class="accomplishment" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="760">
         <h2>1.2M+</h2>
         <p>Req/day peak</p>
       </div>
     </section>
   </section>
     <section class="main-services">
-      <div class="service">
+      <div class="service" data-aos="fade-right" data-aos-duration="700" data-aos-delay="200">
         <button>
         <img class="service-img" src="icons/api (1).png" alt="">
       </button>
@@ -111,7 +112,7 @@
         </article>
       </div>
 
-      <div class="service">
+      <div class="service" data-aos="fade-left" data-aos-duration="700" data-aos-delay="350">
         <button>
         <img class="service-img" src="icons/infrastructure.png" alt="">
       </button>
@@ -121,7 +122,7 @@
         </article>
       </div>
 
-      <div class="service">
+      <div class="service" data-aos="fade-right" data-aos-duration="700" data-aos-delay="500">
         <button>
         <img class="service-img" src="icons/stack.png" alt="">
       </button>
@@ -131,7 +132,7 @@
         </article>
       </div>
 
-      <div class="service">
+      <div class="service" data-aos="fade-left" data-aos-duration="700" data-aos-delay="650">
         <button>
         <img class="service-img" src="icons/telescope.png" alt="">
       </button>
@@ -144,10 +145,11 @@
     </section>
     </main>
 
-    <main class="Experience-section">
+
+    <main class="Experience-section" id="Exper">
       <header class="headings">
-        <p>02-Experience</p>
-        <h2>Where i have worked</h2>
+        <p data-aos="fade-right" data-aos-duration="600" data-aos-delay="0">02-Experience</p>
+        <h2 data-aos="fade-up" data-aos-duration="800" data-aos-delay="150">Where i have worked</h2>
       </header>
       <section class="experiences-container">
 
@@ -155,49 +157,63 @@
     </main>
     
     <main class="project-section">
-      
-    </main>
-    <main class="Contact-section">
       <header>
-        <p>04-Contact</p>
-        <h3>Let's build something</h3>
+        <p data-aos="fade-right" data-aos-duration="600" data-aos-delay="0">03-Projects</p>
+        <h3 data-aos="fade-up" data-aos-duration="800" data-aos-delay="150">Selected Work</h3>
       </header>
-      <div>
+      <section class="main-project-container">
+        
+      </section>
+    </main>
+
+
+   <main class="Contact-section" id="contact">
+      <header class="section-number">
+        <p data-aos="fade-right" data-aos-duration="600" data-aos-delay="0">04-Contact</p>
+        <h3 data-aos="fade-up" data-aos-duration="800" data-aos-delay="150">Let's build something</h3>
+      </header>
+      <div class="platforms-forms">
         <section>
           <article>
-            <p>Open to senior engineering roles, fractional CTO engagements, and architecture consulting. Response time under 24 hours</p>
+            <p data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">Open to senior engineering roles, fractional CTO engagements, and architecture consulting. Response time under 24 hours</p>
           </article>
-          <section>
-            <p></p>
-            <p></p>
-            <p></p>
-            <p></p>
-            <p></p>
+          <section class="contact-platforms">
+            <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2FGitHub.com%2FjerrysHacktive&urlhash=w1zM&mt=C2YXARhrFtiY7UXndnrBmBcvo4s_ooeQ8j89QCQAbgxtCw22pZ7BjyCoFLaSdEphYhcJT6Ua2TwrJ_7riBq8BRBx4rTw&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BLZnfBDJGSh2tKe0Lz7tvIQ%3D%3D" data-aos="fade-right" data-aos-duration="600" data-aos-delay="450"><footer class="platforms"><img src="icons/github.png" alt=""><p>Github</p></footer></a>
+            <a href="https://www.linkedin.com/in/bowoto-jeremiah-temitope-552150289/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B1wqe8%2BtXQb6xFM%2Fp6D5YDA%3D%3D" data-aos="fade-right" data-aos-duration="600" data-aos-delay="550"><footer class="platforms"><img src="icons/social.png" alt=""><p>LinkedIn</p></footer></a>
+            <a data-aos="fade-right" data-aos-duration="600" data-aos-delay="650"><footer class="platforms"><img src="icons/whatsapp.png" alt=""><p>WhatsApp</p></footer></a>
+            <a data-aos="fade-right" data-aos-duration="600" data-aos-delay="750"><footer class="platforms"><img src="icons/phone.png" alt=""><p>07042642921</p></footer></a>
           </section>
         </section>
-        <section>
+
+        <section class="contact-form">
+          
           <form action="">
-            <div>
+            <footer>
+            <div data-aos="fade-left" data-aos-duration="700" data-aos-delay="400">
               <label for="">Name
                 <input type="text" placeholder="Your name">
               </label>
             </div>
 
-            <div>
+            <div data-aos="fade-left" data-aos-duration="700" data-aos-delay="500">
               <label for="">Email
                 <input type="email" placeholder="Your email">
               </label>
             </div>
+            </footer>
 
-            <div>
-              <label for="">message
+            <div data-aos="fade-left" data-aos-duration="700" data-aos-delay="600">
+              <label for="">Message
                 <textarea name="" id="" placeholder="Enter your message here..."></textarea>
               </label>
             </div>
           </form>
+          <button class="send-btn" data-aos-anchor-placement="top-bottom" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="750"><img class="send-btn-img" src="icons/send.png">Send</button>
         </section>
       </div>
     </main>
+
+
     <script src="script.js"></script>
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 <script>
