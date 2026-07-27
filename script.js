@@ -119,7 +119,7 @@ const projects = [
         projectImg: 'icons/shankTiks.png',
         Name: 'ShanksTiks',
         Year: '2026',
-        description: 'ShanksTix (An event and ticketing system),powering the the ticketing ecosystem',
+        description: 'ShanksTix (An event and ticketing system),powering the ticketing ecosystem',
         Technologis: ['Javascript', 'Expressjs', 'TypeScript', 'Api Documentation', 'Prisma ORM', 'PostgreSQL'],
         GithubLink: '',
         DemoLink: 'https://shankstix.com/'  
