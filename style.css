@@ -264,7 +264,7 @@ font-family: 'Outfit';
     margin: 0;
     font-family: 'Outfit';
     font-size: 14px;
-    max-width: 300px;
+    max-width: 350px;
 }
 /*about section responsiveness*/
 @media (max-width: 832px) {
