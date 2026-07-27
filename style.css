@@ -152,7 +152,8 @@ nav ul li:hover{
 /*homesection responsiveness*/
 @media (max-width: 832px) {
     .full-Name{
-        margin-top: 0
+        margin-top: 0;
+        font-size: 24px;
     }
     .current-state{
       margin-top: 5em;
